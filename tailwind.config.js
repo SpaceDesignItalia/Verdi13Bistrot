@@ -24,6 +24,10 @@ export default {
               DEFAULT: "#332F29",
               foreground: "#ffffff",
             },
+            tertiary: {
+              DEFAULT: "#F9EED3",
+              foreground: "#332F29",
+            },
             focus: "#B77539",
           },
         },
