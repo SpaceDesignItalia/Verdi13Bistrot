@@ -20,6 +20,10 @@ export default {
               DEFAULT: "#B77539",
               foreground: "#ffffff",
             },
+            secondary: {
+              DEFAULT: "#332F29",
+              foreground: "#ffffff",
+            },
             focus: "#B77539",
           },
         },
