@@ -11,7 +11,7 @@ export default function Footbar() {
       { name: "Home", href: "#" },
       { name: "I nostri prodotti", href: "#" },
       { name: "Menu", href: "#" },
-      { name: "Chi siamo", href: "#" },
+      { name: "Chi siamo", href: "/about" },
     ],
     social: [
       {

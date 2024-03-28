@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { Button } from "@nextui-org/react";
 import { Disclosure } from "@headlessui/react";
 import Logo from "../../assets/logoBlack.png";
@@ -11,6 +11,12 @@ function classNames(...classes) {
 }
 
 export default function Navbar() {
+  const [currentUrl, setCurrentUrl] = useState("");
+
+  useEffect(() => {
+    setCurrentUrl(window.location.pathname);
+  }, []);
+
   return (
     <Disclosure as="nav" className="bg-white shadow">
       {({ open }) => (
@@ -44,25 +50,45 @@ export default function Navbar() {
                   {/* Current: "border-indigo-500 text-gray-900", Default: "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700" */}
                   <a
                     href="/"
-                    className="inline-flex items-center border-b-2 border-primary px-1 pt-1 text-sm font-medium text-gray-900"
+                    className={classNames(
+                      "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
+                      currentUrl === "/"
+                        ? "border-primary text-gray-900"
+                        : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    )}
                   >
                     Home
                   </a>
                   <a
-                    href="/"
-                    className="inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    href="/products"
+                    className={classNames(
+                      "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
+                      currentUrl === "/products"
+                        ? "border-primary text-gray-900"
+                        : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    )}
                   >
                     I nostri prodotti
                   </a>
                   <a
-                    href="#"
-                    className="inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    href="/menu"
+                    className={classNames(
+                      "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
+                      currentUrl === "/menu"
+                        ? "border-primary text-gray-900"
+                        : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    )}
                   >
                     Menu
                   </a>
                   <a
-                    href="#"
-                    className="inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    href="/about"
+                    className={classNames(
+                      "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
+                      currentUrl === "/about"
+                        ? "border-primary text-gray-900"
+                        : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
+                    )}
                   >
                     Chi siamo
                   </a>
@@ -87,31 +113,51 @@ export default function Navbar() {
               {/* Current: "bg-indigo-50 border-indigo-500 text-indigo-700", Default: "border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700" */}
               <Disclosure.Button
                 as="a"
-                href="#"
-                className="block border-l-4 border-primary bg-[#fac596] py-2 pl-3 pr-4 text-base font-medium"
+                href="/"
+                className={classNames(
+                  "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
+                  currentUrl === "/"
+                    ? "border-primary bg-[#fac596] text-gray-900"
+                    : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                )}
               >
-                Dashboard
+                Home
               </Disclosure.Button>
               <Disclosure.Button
                 as="a"
-                href="#"
-                className="block border-l-4 border-transparent py-2 pl-3 pr-4 text-base font-medium text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                href="/products"
+                className={classNames(
+                  "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
+                  currentUrl === "/products"
+                    ? "border-primary bg-[#fac596] text-gray-900"
+                    : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                )}
               >
-                Team
+                I nostri prodotti
               </Disclosure.Button>
               <Disclosure.Button
                 as="a"
-                href="#"
-                className="block border-l-4 border-transparent py-2 pl-3 pr-4 text-base font-medium text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                href="/menu"
+                className={classNames(
+                  "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
+                  currentUrl === "/menu"
+                    ? "border-primary bg-[#fac596] text-gray-900"
+                    : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                )}
               >
-                Projects
+                Menu
               </Disclosure.Button>
               <Disclosure.Button
                 as="a"
-                href="#"
-                className="block border-l-4 border-transparent py-2 pl-3 pr-4 text-base font-medium text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                href="/about"
+                className={classNames(
+                  "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
+                  currentUrl === "/about"
+                    ? "border-primary bg-[#fac596] text-gray-900"
+                    : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
+                )}
               >
-                Calendar
+                Chi siamo
               </Disclosure.Button>
             </div>
             <div className="py-5 px-3">

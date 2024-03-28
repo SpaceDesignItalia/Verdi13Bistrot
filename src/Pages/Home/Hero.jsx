@@ -1,5 +1,5 @@
 import React from "react";
-import HeroImg from "../../assets/HomeHero.jpg";
+import HeroImg from "../../assets/Home/HomeHero.jpg";
 import { Button } from "@nextui-org/button";
 
 export default function Hero() {

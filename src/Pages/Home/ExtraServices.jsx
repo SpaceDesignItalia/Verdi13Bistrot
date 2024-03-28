@@ -1,8 +1,8 @@
 import React from "react";
-import FoodBankRoundedIcon from "@mui/icons-material/FoodBankRounded";
-import CelebrationRoundedIcon from "@mui/icons-material/CelebrationRounded";
 import RecordVoiceOverRoundedIcon from "@mui/icons-material/RecordVoiceOverRounded";
 import LocalBarRoundedIcon from "@mui/icons-material/LocalBarRounded";
+import { LuChefHat } from "react-icons/lu";
+import { BiParty } from "react-icons/bi";
 
 export default function ExtraServices() {
   const features = [
@@ -10,13 +10,13 @@ export default function ExtraServices() {
       name: "Chef a domicilio",
       description:
         "Offriamo un'esperienza culinaria esclusiva direttamente nella comodità della tua casa. Il nostro chef preparerà piatti deliziosi e raffinati, personalizzati secondo i tuoi gusti e le tue preferenze, per un'esperienza gastronomica indimenticabile.",
-      icon: FoodBankRoundedIcon,
+      icon: LuChefHat,
     },
     {
       name: "Eventi privati",
       description:
         "Desideri organizzare un evento memorabile? Il Verdi13 è il luogo perfetto. Con la nostra esperienza e la nostra attenzione ai dettagli, possiamo trasformare il tuo evento privato in un'occasione unica e indimenticabile, che riflette il tuo stile e le tue preferenze.",
-      icon: CelebrationRoundedIcon,
+      icon: BiParty,
     },
     {
       name: "Servizio catering",

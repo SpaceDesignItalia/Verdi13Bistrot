@@ -1,10 +1,10 @@
 import React from "react";
-import image1 from "../../assets/gallery1.jpg";
-import image2 from "../../assets/gallery2.jpg";
-import image3 from "../../assets/gallery3.jpg";
-import image4 from "../../assets/gallery4.jpg";
-import image5 from "../../assets/gallery5.jpg";
-import image6 from "../../assets/gallery6.jpg";
+import image1 from "../../assets/Home/gallery1.jpg";
+import image2 from "../../assets/Home/gallery2.jpg";
+import image3 from "../../assets/Home/gallery3.jpg";
+import image4 from "../../assets/Home/gallery4.jpg";
+import image5 from "../../assets/Home/gallery5.jpg";
+import image6 from "../../assets/Home/gallery6.jpg";
 
 export default function Gallery() {
   const images = [
