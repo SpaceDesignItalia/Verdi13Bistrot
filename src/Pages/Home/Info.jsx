@@ -1,6 +1,5 @@
-import { Button } from "@nextui-org/button";
 import React from "react";
-import InfoImg from "../../assets/Info.jpg";
+import InfoImg from "../../assets/Home/Info.jpg";
 
 export default function Info() {
   return (
