@@ -8,10 +8,10 @@ export default function Footbar() {
   const date = new Date().getFullYear();
   const navigation = {
     solutions: [
-      { name: "Home", href: "#" },
-      { name: "I nostri prodotti", href: "#" },
-      { name: "Menu", href: "#" },
-      { name: "Chi siamo", href: "/about" },
+      { name: "Home", href: "/" },
+      { name: "I nostri prodotti", href: "/prodotti" },
+      { name: "Menu", href: "/menu" },
+      { name: "Chi siamo", href: "/chi-siamo" },
     ],
     social: [
       {
@@ -114,7 +114,9 @@ export default function Footbar() {
             ))}
           </div>
           <p className="mt-8 text-xs leading-5 text-secondary-foreground md:order-2 md:mt-0">
-            &copy; {date} Antica Caffetteria Verdi S.R.L.S.
+            &copy; {date} Antica Caffetteria Verdi S.r.l.s. | P.iva: IT | Made
+            with ♥ by{" "}
+            <a href="https://www.spacedesign-italia.it">Space Design Italia</a>
           </p>
           <div className="mt-8 text-xs leading-5 text-secondary-foreground md:order-3 md:mt-0" />
         </div>

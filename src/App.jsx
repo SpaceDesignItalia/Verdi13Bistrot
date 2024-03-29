@@ -4,6 +4,7 @@ import { Route, Routes } from "react-router-dom";
 import Navbar from "./Components/Layout/Navbar";
 import Footbar from "./Components/Layout/Footbar";
 import AboutUs from "./Pages/AboutUs/AboutUs";
+import Products from "./Pages/Products/Products";
 
 export default function App() {
   return (
@@ -11,7 +12,8 @@ export default function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/about" element={<AboutUs />} />
+        <Route path="/prodotti" element={<Products />} />
+        <Route path="/chi-siamo" element={<AboutUs />} />
       </Routes>
       <Footbar />
     </>
