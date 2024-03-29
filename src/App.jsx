@@ -12,8 +12,8 @@ export default function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/products" element={<Products />} />
-        <Route path="/about" element={<AboutUs />} />
+        <Route path="/prodotti" element={<Products />} />
+        <Route path="/chi-siamo" element={<AboutUs />} />
       </Routes>
       <Footbar />
     </>

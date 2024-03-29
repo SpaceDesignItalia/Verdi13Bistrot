@@ -36,7 +36,7 @@ export default function History() {
 
           <div className="relative -mx-4 mt-10 lg:mt-0" aria-hidden="true">
             <img
-              className="relative mx-auto"
+              className="relative mx-auto rounded-2xl"
               width={490}
               src={HistoryImg1}
               alt="History img 1"
@@ -64,7 +64,7 @@ export default function History() {
 
             <div className="relative -mx-4 mt-10 lg:col-start-1 lg:mt-0">
               <img
-                className="relative mx-auto"
+                className="relative mx-auto rounded-2xl"
                 width={490}
                 src={HistoryImg2}
                 alt="History img 2"

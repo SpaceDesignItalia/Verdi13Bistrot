@@ -27,7 +27,7 @@ export default function Navbar() {
                 {/* Mobile menu button */}
                 <Disclosure.Button className="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary">
                   <span className="absolute -inset-0.5" />
-                  <span className="sr-only">Open main menu</span>
+                  <span className="sr-only">Menu principale</span>
                   {open ? (
                     <CloseRoundedIcon
                       className="block h-6 w-6"
@@ -60,10 +60,10 @@ export default function Navbar() {
                     Home
                   </a>
                   <a
-                    href="/products"
+                    href="/prodotti"
                     className={classNames(
                       "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
-                      currentUrl === "/products"
+                      currentUrl === "/prodotti"
                         ? "border-primary text-gray-900"
                         : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
                     )}
@@ -82,10 +82,10 @@ export default function Navbar() {
                     Menu
                   </a>
                   <a
-                    href="/about"
+                    href="/chi-siamo"
                     className={classNames(
                       "inline-flex items-center border-b-2 px-1 pt-1 text-sm font-medium",
-                      currentUrl === "/about"
+                      currentUrl === "/chi-siamo"
                         ? "border-primary text-gray-900"
                         : "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700"
                     )}
@@ -125,10 +125,10 @@ export default function Navbar() {
               </Disclosure.Button>
               <Disclosure.Button
                 as="a"
-                href="/products"
+                href="/prodotti"
                 className={classNames(
                   "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
-                  currentUrl === "/products"
+                  currentUrl === "/prodotti"
                     ? "border-primary bg-[#fac596] text-gray-900"
                     : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
                 )}
@@ -149,10 +149,10 @@ export default function Navbar() {
               </Disclosure.Button>
               <Disclosure.Button
                 as="a"
-                href="/about"
+                href="/chi-siamo"
                 className={classNames(
                   "block border-l-4 py-2 pl-3 pr-4 text-base font-medium",
-                  currentUrl === "/about"
+                  currentUrl === "/chi-siamo"
                     ? "border-primary bg-[#fac596] text-gray-900"
                     : "border-transparent text-gray-500 hover:border-gray-300 hover:bg-gray-50 hover:text-gray-700"
                 )}
